@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+
+    background-image: url("images/image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+header {
+    background-color: #183153;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.event {
+    background-color: rgba(255, 255, 255, 0.85);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #183153;
+}
+
+.event h2 {
+    color: #183153;
+}
+
+footer {
+    background-color: #183153;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
